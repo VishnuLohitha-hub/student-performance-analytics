@@ -1,0 +1,501 @@
+student_id,subject,attendance_pct,assignment_score,quiz_score,midterm_score,final_score
+STU001,Python,71.0,69,74,88,58
+STU001,Mathematics,63.48,51,68,72,73
+STU001,Computer Networks,61.06,82,76,85,61
+STU001,Statistics,83.57,68,71,69,77
+STU001,Database Systems,73.61,56,87,93,67
+STU002,Python,63.87,84,63,83,57
+STU002,Mathematics,81.45,86,75,57,69
+STU002,Computer Networks,84.74,85,65,76,73
+STU002,Statistics,69.12,76,81,77,82
+STU002,Database Systems,71.12,70,68,71,83
+STU003,Python,85.92,92,63,65,68
+STU003,Mathematics,75.18,63,86,68,51
+STU003,Computer Networks,93.71,64,70,61,80
+STU003,Statistics,70.71,71,76,95,77
+STU003,Database Systems,86.22,63,48,84,59
+STU004,Python,69.87,67,71,54,60
+STU004,Mathematics,75.98,81,100,70,74
+STU004,Computer Networks,61.88,85,85,77,61
+STU004,Statistics,62.54,50,100,46,68
+STU004,Database Systems,94.43,90,76,69,60
+STU005,Python,64.46,84,58,75,96
+STU005,Mathematics,70.54,64,63,70,93
+STU005,Computer Networks,71.94,60,60,59,83
+STU005,Statistics,81.58,84,73,57,82
+STU005,Database Systems,60.78,70,92,60,76
+STU006,Python,62.32,80,43,74,71
+STU006,Mathematics,62.77,64,43,72,74
+STU006,Computer Networks,81.99,61,87,56,67
+STU006,Statistics,81.57,62,55,49,100
+STU006,Database Systems,86.0,52,69,69,69
+STU007,Python,69.2,75,64,68,57
+STU007,Mathematics,96.22,58,67,60,65
+STU007,Computer Networks,68.57,78,83,83,50
+STU007,Statistics,91.38,59,66,57,75
+STU007,Database Systems,76.94,70,45,67,46
+STU008,Python,63.94,34,48,47,34
+STU008,Mathematics,67.61,31,45,40,51
+STU008,Computer Networks,96.93,23,50,38,40
+STU008,Statistics,99.97,55,14,61,30
+STU008,Database Systems,66.65,34,42,38,44
+STU009,Python,70.61,67,50,35,18
+STU009,Mathematics,99.82,58,29,41,53
+STU009,Computer Networks,98.75,54,34,40,47
+STU009,Statistics,83.37,43,23,46,65
+STU009,Database Systems,63.2,68,53,60,42
+STU010,Python,64.8,70,58,51,54
+STU010,Mathematics,76.77,54,57,71,61
+STU010,Computer Networks,88.65,65,76,60,54
+STU010,Statistics,72.65,64,60,26,76
+STU010,Database Systems,99.84,70,68,62,94
+STU011,Python,74.78,76,100,100,85
+STU011,Mathematics,99.49,77,89,89,95
+STU011,Computer Networks,86.54,82,96,88,95
+STU011,Statistics,82.13,93,88,100,88
+STU011,Database Systems,85.37,83,89,100,100
+STU012,Python,63.69,52,63,78,59
+STU012,Mathematics,85.48,58,79,48,55
+STU012,Computer Networks,60.39,77,70,70,50
+STU012,Statistics,93.38,54,56,66,67
+STU012,Database Systems,95.96,65,36,65,54
+STU013,Python,91.2,77,81,65,67
+STU013,Mathematics,97.2,68,94,49,82
+STU013,Computer Networks,60.99,53,71,62,93
+STU013,Statistics,94.56,64,76,64,73
+STU013,Database Systems,94.89,67,77,66,78
+STU014,Python,72.21,62,52,67,61
+STU014,Mathematics,73.13,77,36,57,78
+STU014,Computer Networks,75.99,72,58,65,57
+STU014,Statistics,98.82,71,88,59,66
+STU014,Database Systems,77.38,59,50,49,50
+STU015,Python,70.19,69,60,60,75
+STU015,Mathematics,88.78,55,59,44,57
+STU015,Computer Networks,86.57,63,55,69,72
+STU015,Statistics,72.01,47,56,71,51
+STU015,Database Systems,65.09,65,35,73,48
+STU016,Python,84.62,45,63,58,49
+STU016,Mathematics,77.2,36,40,37,52
+STU016,Computer Networks,68.55,28,53,51,41
+STU016,Statistics,63.39,35,47,38,69
+STU016,Database Systems,90.05,45,41,50,51
+STU017,Python,93.99,84,84,77,67
+STU017,Mathematics,87.85,68,63,73,72
+STU017,Computer Networks,90.04,72,73,67,65
+STU017,Statistics,98.32,75,69,72,73
+STU017,Database Systems,78.26,92,78,57,90
+STU018,Python,98.0,81,60,68,56
+STU018,Mathematics,93.22,50,63,70,56
+STU018,Computer Networks,70.37,71,88,72,55
+STU018,Statistics,85.07,70,76,69,81
+STU018,Database Systems,72.79,65,69,73,91
+STU019,Python,76.3,67,59,68,74
+STU019,Mathematics,96.19,81,55,62,85
+STU019,Computer Networks,75.22,57,82,71,71
+STU019,Statistics,98.14,51,53,80,54
+STU019,Database Systems,68.82,67,73,82,82
+STU020,Python,87.17,69,78,68,75
+STU020,Mathematics,84.89,84,76,72,73
+STU020,Computer Networks,85.71,81,84,84,78
+STU020,Statistics,68.47,66,92,61,89
+STU020,Database Systems,93.28,74,79,88,76
+STU021,Python,86.01,83,87,67,84
+STU021,Mathematics,67.97,59,90,84,97
+STU021,Computer Networks,82.56,94,87,100,84
+STU021,Statistics,84.29,77,83,78,97
+STU021,Database Systems,64.32,60,93,85,69
+STU022,Python,75.87,44,40,39,28
+STU022,Mathematics,64.08,48,22,40,41
+STU022,Computer Networks,99.35,47,34,35,50
+STU022,Statistics,80.24,34,64,47,39
+STU022,Database Systems,98.43,32,28,42,31
+STU023,Python,70.8,43,74,56,55
+STU023,Mathematics,89.24,70,66,90,72
+STU023,Computer Networks,95.27,65,69,81,59
+STU023,Statistics,61.15,63,73,63,74
+STU023,Database Systems,73.61,86,82,57,69
+STU024,Python,97.92,87,84,55,75
+STU024,Mathematics,87.62,67,63,75,68
+STU024,Computer Networks,68.86,71,64,63,66
+STU024,Statistics,81.24,59,83,65,91
+STU024,Database Systems,70.84,74,80,76,80
+STU025,Python,67.41,48,55,65,47
+STU025,Mathematics,80.99,25,51,57,55
+STU025,Computer Networks,67.18,59,67,53,47
+STU025,Statistics,82.13,79,50,47,62
+STU025,Database Systems,94.91,44,40,47,44
+STU026,Python,62.06,85,70,80,63
+STU026,Mathematics,62.96,73,72,83,88
+STU026,Computer Networks,72.15,80,75,76,57
+STU026,Statistics,91.63,77,89,63,79
+STU026,Database Systems,94.41,83,74,64,63
+STU027,Python,68.31,46,74,86,75
+STU027,Mathematics,63.0,75,83,70,61
+STU027,Computer Networks,69.26,66,65,54,51
+STU027,Statistics,96.96,75,74,55,54
+STU027,Database Systems,77.01,50,54,66,91
+STU028,Python,62.86,64,69,60,43
+STU028,Mathematics,71.54,71,73,52,30
+STU028,Computer Networks,80.02,56,60,71,63
+STU028,Statistics,72.89,60,65,80,54
+STU028,Database Systems,83.01,97,45,56,51
+STU029,Python,78.82,96,76,72,99
+STU029,Mathematics,85.39,100,86,92,85
+STU029,Computer Networks,86.81,99,98,84,88
+STU029,Statistics,97.81,84,97,79,81
+STU029,Database Systems,72.93,94,100,89,53
+STU030,Python,86.31,59,65,73,80
+STU030,Mathematics,90.26,57,54,73,84
+STU030,Computer Networks,97.11,54,76,90,93
+STU030,Statistics,84.35,69,76,55,64
+STU030,Database Systems,63.73,91,67,63,70
+STU031,Python,88.66,69,69,78,97
+STU031,Mathematics,69.75,55,68,76,93
+STU031,Computer Networks,95.17,73,85,72,82
+STU031,Statistics,97.37,69,57,78,77
+STU031,Database Systems,83.48,87,93,79,89
+STU032,Python,73.8,72,79,75,87
+STU032,Mathematics,67.55,80,69,86,100
+STU032,Computer Networks,61.75,83,65,88,72
+STU032,Statistics,86.55,96,54,81,84
+STU032,Database Systems,80.09,67,71,92,74
+STU033,Python,88.9,57,44,68,67
+STU033,Mathematics,98.77,68,49,73,44
+STU033,Computer Networks,94.09,43,66,51,50
+STU033,Statistics,90.38,73,61,57,76
+STU033,Database Systems,96.84,65,79,59,53
+STU034,Python,85.35,82,65,66,48
+STU034,Mathematics,61.84,77,65,70,79
+STU034,Computer Networks,81.25,58,66,76,79
+STU034,Statistics,94.83,69,68,79,70
+STU034,Database Systems,78.45,74,83,94,76
+STU035,Python,66.32,78,76,90,71
+STU035,Mathematics,76.97,79,87,100,91
+STU035,Computer Networks,79.33,96,88,100,50
+STU035,Statistics,71.81,72,100,84,84
+STU035,Database Systems,87.43,99,87,83,75
+STU036,Python,96.17,59,84,55,56
+STU036,Mathematics,85.46,52,51,60,45
+STU036,Computer Networks,93.53,48,45,58,54
+STU036,Statistics,77.63,49,54,71,69
+STU036,Database Systems,89.9,66,69,35,55
+STU037,Python,93.22,42,45,66,23
+STU037,Mathematics,89.86,48,43,51,53
+STU037,Computer Networks,98.66,45,58,32,80
+STU037,Statistics,92.18,43,32,60,62
+STU037,Database Systems,78.19,47,38,31,25
+STU038,Python,97.61,66,66,83,65
+STU038,Mathematics,82.46,67,56,80,70
+STU038,Computer Networks,96.38,57,72,78,85
+STU038,Statistics,72.17,56,61,65,56
+STU038,Database Systems,78.15,53,43,72,56
+STU039,Python,76.6,66,83,79,45
+STU039,Mathematics,61.31,85,63,80,96
+STU039,Computer Networks,63.97,66,66,59,84
+STU039,Statistics,75.93,70,74,77,80
+STU039,Database Systems,86.51,63,61,60,94
+STU040,Python,69.74,84,86,92,84
+STU040,Mathematics,68.29,79,98,72,81
+STU040,Computer Networks,96.02,95,75,78,80
+STU040,Statistics,70.03,82,91,77,75
+STU040,Database Systems,91.6,75,85,76,79
+STU041,Python,89.83,59,51,74,65
+STU041,Mathematics,80.15,71,75,70,77
+STU041,Computer Networks,80.86,52,41,79,85
+STU041,Statistics,76.06,75,66,59,76
+STU041,Database Systems,63.23,69,68,69,68
+STU042,Python,81.93,74,100,77,86
+STU042,Mathematics,84.22,100,100,98,74
+STU042,Computer Networks,90.76,88,81,81,92
+STU042,Statistics,73.56,79,92,98,96
+STU042,Database Systems,86.6,85,94,92,87
+STU043,Python,63.86,71,73,55,58
+STU043,Mathematics,82.46,70,72,80,63
+STU043,Computer Networks,90.01,86,88,62,92
+STU043,Statistics,74.07,72,67,71,69
+STU043,Database Systems,64.33,69,81,66,76
+STU044,Python,92.29,72,29,63,40
+STU044,Mathematics,85.71,79,61,61,47
+STU044,Computer Networks,67.22,54,47,56,58
+STU044,Statistics,94.79,47,51,66,71
+STU044,Database Systems,61.23,56,48,48,62
+STU045,Python,91.07,71,54,57,66
+STU045,Mathematics,84.71,61,54,51,51
+STU045,Computer Networks,77.68,49,56,77,69
+STU045,Statistics,71.33,66,53,47,57
+STU045,Database Systems,75.81,56,58,58,56
+STU046,Python,65.49,80,91,98,81
+STU046,Mathematics,67.03,68,93,59,80
+STU046,Computer Networks,92.25,98,90,82,81
+STU046,Statistics,96.85,88,68,64,71
+STU046,Database Systems,76.71,81,81,71,100
+STU047,Python,96.79,43,75,66,56
+STU047,Mathematics,80.96,69,47,61,49
+STU047,Computer Networks,66.73,63,49,55,27
+STU047,Statistics,73.98,54,52,35,59
+STU047,Database Systems,65.86,49,61,69,57
+STU048,Python,67.09,56,41,55,33
+STU048,Mathematics,77.96,66,47,44,41
+STU048,Computer Networks,94.57,51,50,65,60
+STU048,Statistics,72.11,54,59,45,54
+STU048,Database Systems,78.08,72,62,74,67
+STU049,Python,80.28,71,67,85,89
+STU049,Mathematics,77.99,62,89,67,76
+STU049,Computer Networks,66.03,92,87,84,92
+STU049,Statistics,88.57,77,75,82,82
+STU049,Database Systems,77.58,93,75,81,75
+STU050,Python,76.35,72,93,83,61
+STU050,Mathematics,62.64,91,89,75,99
+STU050,Computer Networks,86.26,96,65,72,94
+STU050,Statistics,65.66,64,100,76,67
+STU050,Database Systems,83.8,87,75,65,95
+STU051,Python,93.16,65,78,62,60
+STU051,Mathematics,76.94,77,72,87,83
+STU051,Computer Networks,97.91,85,70,80,82
+STU051,Statistics,93.78,82,95,90,93
+STU051,Database Systems,61.51,61,68,95,88
+STU052,Python,66.49,89,63,83,73
+STU052,Mathematics,77.51,68,90,81,95
+STU052,Computer Networks,71.4,80,67,71,78
+STU052,Statistics,92.34,62,85,63,100
+STU052,Database Systems,99.38,73,83,71,91
+STU053,Python,92.05,90,99,100,77
+STU053,Mathematics,82.18,78,100,100,100
+STU053,Computer Networks,90.52,87,90,100,100
+STU053,Statistics,97.86,100,96,100,92
+STU053,Database Systems,62.13,96,85,94,100
+STU054,Python,61.13,89,62,60,53
+STU054,Mathematics,65.5,67,94,70,65
+STU054,Computer Networks,88.22,71,72,79,76
+STU054,Statistics,93.4,56,66,66,71
+STU054,Database Systems,71.52,71,75,54,83
+STU055,Python,96.21,68,65,65,57
+STU055,Mathematics,65.74,66,51,73,67
+STU055,Computer Networks,86.57,77,94,82,81
+STU055,Statistics,80.29,71,82,65,55
+STU055,Database Systems,85.43,74,76,65,89
+STU056,Python,73.79,73,57,77,53
+STU056,Mathematics,73.3,86,78,77,67
+STU056,Computer Networks,91.17,59,78,61,57
+STU056,Statistics,62.52,76,61,73,78
+STU056,Database Systems,67.98,97,81,41,70
+STU057,Python,90.13,61,67,73,68
+STU057,Mathematics,73.28,43,71,71,80
+STU057,Computer Networks,95.79,53,39,83,48
+STU057,Statistics,96.97,63,42,61,62
+STU057,Database Systems,84.1,59,70,51,61
+STU058,Python,86.44,72,92,61,85
+STU058,Mathematics,74.06,96,83,53,100
+STU058,Computer Networks,70.98,100,73,90,85
+STU058,Statistics,74.53,81,59,82,74
+STU058,Database Systems,84.3,77,73,94,86
+STU059,Python,82.69,71,50,54,76
+STU059,Mathematics,90.52,61,51,58,49
+STU059,Computer Networks,69.98,73,79,76,51
+STU059,Statistics,82.47,64,63,73,23
+STU059,Database Systems,71.42,75,76,58,82
+STU060,Python,78.08,97,81,100,99
+STU060,Mathematics,93.82,84,98,100,95
+STU060,Computer Networks,95.65,98,73,100,80
+STU060,Statistics,91.75,83,88,90,95
+STU060,Database Systems,91.61,100,91,75,100
+STU061,Python,63.45,52,39,97,53
+STU061,Mathematics,90.77,44,58,52,75
+STU061,Computer Networks,78.0,54,52,47,73
+STU061,Statistics,85.59,44,69,82,30
+STU061,Database Systems,62.22,65,61,61,62
+STU062,Python,88.37,68,100,98,66
+STU062,Mathematics,70.02,73,70,88,89
+STU062,Computer Networks,81.34,75,81,87,78
+STU062,Statistics,86.35,79,65,89,67
+STU062,Database Systems,93.01,84,82,72,68
+STU063,Python,76.66,46,51,50,53
+STU063,Mathematics,98.27,54,39,62,56
+STU063,Computer Networks,62.92,52,72,64,51
+STU063,Statistics,84.27,61,53,76,58
+STU063,Database Systems,99.01,40,68,68,50
+STU064,Python,78.66,67,77,75,74
+STU064,Mathematics,75.37,62,62,72,62
+STU064,Computer Networks,73.1,60,63,69,53
+STU064,Statistics,80.59,59,68,94,73
+STU064,Database Systems,80.22,75,66,66,71
+STU065,Python,86.17,48,33,50,55
+STU065,Mathematics,95.3,38,44,29,38
+STU065,Computer Networks,82.81,55,52,60,61
+STU065,Statistics,90.58,52,40,80,44
+STU065,Database Systems,99.0,43,30,59,31
+STU066,Python,90.2,100,100,93,96
+STU066,Mathematics,65.48,90,100,82,100
+STU066,Computer Networks,80.62,90,100,100,100
+STU066,Statistics,89.57,93,100,100,82
+STU066,Database Systems,88.35,90,100,85,100
+STU067,Python,91.87,86,85,71,100
+STU067,Mathematics,98.68,90,92,69,69
+STU067,Computer Networks,83.34,80,96,100,70
+STU067,Statistics,65.91,75,86,85,94
+STU067,Database Systems,60.76,86,85,94,83
+STU068,Python,91.0,78,49,60,56
+STU068,Mathematics,65.52,63,71,53,47
+STU068,Computer Networks,72.55,71,84,55,71
+STU068,Statistics,90.88,58,44,55,44
+STU068,Database Systems,67.69,61,76,65,95
+STU069,Python,68.29,77,66,60,51
+STU069,Mathematics,91.82,88,68,75,63
+STU069,Computer Networks,99.21,60,82,44,73
+STU069,Statistics,71.51,61,67,59,60
+STU069,Database Systems,79.16,72,74,82,87
+STU070,Python,65.49,54,54,65,84
+STU070,Mathematics,81.24,62,61,49,75
+STU070,Computer Networks,64.02,65,63,40,55
+STU070,Statistics,76.28,83,55,57,66
+STU070,Database Systems,98.56,58,80,68,61
+STU071,Python,88.92,53,83,49,71
+STU071,Mathematics,67.03,77,95,40,47
+STU071,Computer Networks,97.46,66,85,53,60
+STU071,Statistics,82.72,58,85,78,50
+STU071,Database Systems,81.73,88,30,60,67
+STU072,Python,67.71,66,66,53,64
+STU072,Mathematics,67.45,60,40,44,52
+STU072,Computer Networks,67.02,74,41,67,47
+STU072,Statistics,63.47,58,54,67,70
+STU072,Database Systems,69.92,61,70,62,29
+STU073,Python,60.46,81,55,52,72
+STU073,Mathematics,72.27,68,54,73,82
+STU073,Computer Networks,72.44,56,86,82,61
+STU073,Statistics,68.77,79,70,71,66
+STU073,Database Systems,76.63,52,53,62,47
+STU074,Python,68.74,68,88,71,64
+STU074,Mathematics,77.87,67,63,64,66
+STU074,Computer Networks,81.91,55,67,74,77
+STU074,Statistics,80.81,73,73,64,65
+STU074,Database Systems,80.42,72,56,56,67
+STU075,Python,92.28,88,82,74,93
+STU075,Mathematics,83.13,69,95,87,100
+STU075,Computer Networks,97.38,97,100,95,98
+STU075,Statistics,90.76,87,88,54,76
+STU075,Database Systems,99.71,76,67,99,95
+STU076,Python,87.31,59,53,60,56
+STU076,Mathematics,67.14,54,62,64,56
+STU076,Computer Networks,60.14,74,67,59,51
+STU076,Statistics,81.28,69,57,61,74
+STU076,Database Systems,97.5,65,60,70,53
+STU077,Python,60.63,54,76,79,92
+STU077,Mathematics,88.13,77,93,80,67
+STU077,Computer Networks,68.69,79,77,72,64
+STU077,Statistics,92.63,74,73,65,59
+STU077,Database Systems,72.83,66,72,80,70
+STU078,Python,72.02,87,76,82,45
+STU078,Mathematics,85.04,54,71,91,59
+STU078,Computer Networks,86.85,67,55,59,69
+STU078,Statistics,75.06,65,51,70,56
+STU078,Database Systems,88.3,72,40,38,52
+STU079,Python,69.71,64,71,81,88
+STU079,Mathematics,63.7,57,65,59,64
+STU079,Computer Networks,84.12,81,71,61,68
+STU079,Statistics,82.35,50,42,69,50
+STU079,Database Systems,60.61,88,94,55,100
+STU080,Python,79.16,100,100,100,100
+STU080,Mathematics,82.08,100,92,94,100
+STU080,Computer Networks,70.46,92,100,100,100
+STU080,Statistics,78.78,100,81,96,100
+STU080,Database Systems,82.5,100,100,100,100
+STU081,Python,66.1,56,55,70,69
+STU081,Mathematics,86.18,51,57,53,76
+STU081,Computer Networks,85.67,38,54,61,63
+STU081,Statistics,88.81,55,34,63,43
+STU081,Database Systems,62.35,57,84,66,79
+STU082,Python,90.57,50,78,68,86
+STU082,Mathematics,60.37,56,66,54,53
+STU082,Computer Networks,84.66,54,67,80,67
+STU082,Statistics,60.47,58,64,68,66
+STU082,Database Systems,92.53,58,47,70,63
+STU083,Python,67.68,81,56,74,76
+STU083,Mathematics,74.92,88,65,86,87
+STU083,Computer Networks,87.36,77,88,65,91
+STU083,Statistics,63.74,64,67,87,79
+STU083,Database Systems,66.86,78,65,78,81
+STU084,Python,94.32,67,65,64,59
+STU084,Mathematics,94.72,65,48,61,58
+STU084,Computer Networks,97.02,67,48,82,63
+STU084,Statistics,72.58,70,53,57,36
+STU084,Database Systems,75.93,62,60,58,81
+STU085,Python,73.27,66,53,46,73
+STU085,Mathematics,80.03,51,56,52,29
+STU085,Computer Networks,73.62,60,56,25,35
+STU085,Statistics,61.19,63,47,86,40
+STU085,Database Systems,97.65,53,36,59,49
+STU086,Python,84.74,72,50,73,71
+STU086,Mathematics,88.47,57,53,66,73
+STU086,Computer Networks,60.21,64,78,67,75
+STU086,Statistics,67.5,56,73,66,69
+STU086,Database Systems,74.16,79,77,63,79
+STU087,Python,63.39,78,90,55,86
+STU087,Mathematics,66.78,67,64,73,64
+STU087,Computer Networks,62.53,80,57,73,64
+STU087,Statistics,70.07,69,69,84,62
+STU087,Database Systems,64.28,65,59,94,60
+STU088,Python,92.16,82,96,95,63
+STU088,Mathematics,98.97,92,94,93,84
+STU088,Computer Networks,72.57,100,80,82,100
+STU088,Statistics,79.64,80,82,72,100
+STU088,Database Systems,75.72,96,97,75,78
+STU089,Python,98.12,54,47,70,56
+STU089,Mathematics,87.71,69,75,48,53
+STU089,Computer Networks,85.33,72,67,82,61
+STU089,Statistics,62.96,48,79,65,53
+STU089,Database Systems,96.82,73,60,53,69
+STU090,Python,95.82,47,57,77,72
+STU090,Mathematics,86.3,52,75,91,71
+STU090,Computer Networks,87.1,48,73,72,58
+STU090,Statistics,60.42,60,75,47,59
+STU090,Database Systems,83.01,52,65,63,44
+STU091,Python,60.98,61,71,68,67
+STU091,Mathematics,97.63,60,67,68,52
+STU091,Computer Networks,79.32,63,48,63,57
+STU091,Statistics,72.01,53,63,56,72
+STU091,Database Systems,87.09,49,79,88,61
+STU092,Python,66.41,56,68,81,93
+STU092,Mathematics,67.38,73,70,94,83
+STU092,Computer Networks,67.89,71,73,77,71
+STU092,Statistics,90.09,81,75,97,95
+STU092,Database Systems,67.48,74,91,78,100
+STU093,Python,83.88,53,43,46,41
+STU093,Mathematics,84.69,71,62,39,50
+STU093,Computer Networks,63.39,68,59,59,52
+STU093,Statistics,87.74,61,43,54,63
+STU093,Database Systems,67.43,63,43,42,21
+STU094,Python,82.2,26,32,27,44
+STU094,Mathematics,62.14,30,33,44,49
+STU094,Computer Networks,98.55,20,31,27,19
+STU094,Statistics,93.6,27,32,50,36
+STU094,Database Systems,71.68,29,46,37,44
+STU095,Python,81.99,54,76,75,75
+STU095,Mathematics,74.67,53,73,68,68
+STU095,Computer Networks,99.59,59,89,83,71
+STU095,Statistics,99.97,63,60,74,77
+STU095,Database Systems,99.76,61,72,63,77
+STU096,Python,74.03,54,41,60,63
+STU096,Mathematics,68.26,58,61,52,66
+STU096,Computer Networks,81.55,50,74,55,67
+STU096,Statistics,94.32,72,56,80,76
+STU096,Database Systems,91.43,84,39,61,52
+STU097,Python,88.46,72,88,62,71
+STU097,Mathematics,83.1,68,77,89,60
+STU097,Computer Networks,95.21,82,90,85,73
+STU097,Statistics,74.76,100,88,75,100
+STU097,Database Systems,89.31,78,76,66,72
+STU098,Python,62.53,55,60,55,66
+STU098,Mathematics,70.74,67,53,50,54
+STU098,Computer Networks,79.41,54,77,67,64
+STU098,Statistics,91.36,57,64,70,51
+STU098,Database Systems,60.03,69,60,60,56
+STU099,Python,97.31,63,65,84,68
+STU099,Mathematics,96.15,77,74,77,61
+STU099,Computer Networks,69.37,82,57,54,83
+STU099,Statistics,65.31,68,71,84,88
+STU099,Database Systems,92.68,69,80,67,71
+STU100,Python,75.32,75,70,67,100
+STU100,Mathematics,65.49,78,56,99,100
+STU100,Computer Networks,65.71,74,75,68,64
+STU100,Statistics,88.9,71,70,61,86
+STU100,Database Systems,94.4,79,78,76,58
