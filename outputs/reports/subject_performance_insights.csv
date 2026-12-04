@@ -1,0 +1,6 @@
+subject,average_score,average_attendance,score_std,highest_score,lowest_score,performance_level
+Computer Networks,69.2575,80.7831,13.722974128788334,98.0,24.25,Needs Improvement
+Database Systems,68.8125,80.0586,13.811153037756231,100.0,33.25,Needs Improvement
+Statistics,68.1575,81.2881,12.532364918663415,97.0,36.25,Needs Improvement
+Mathematics,68.0025,79.1625,13.832169310281117,96.5,37.25,Needs Improvement
+Python,67.93,78.6241,12.664876269000455,100.0,32.25,Needs Improvement
